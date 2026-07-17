@@ -9,8 +9,8 @@ interface ProjectCardProps {
   description: string;
   contribution: string;
   tech: string[];
-  live: string;
-  github: string;
+  live?: string;
+  github?: string;
 }
 
 export default function ProjectCard({

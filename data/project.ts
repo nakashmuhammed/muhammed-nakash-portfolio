@@ -18,7 +18,7 @@ export const projects = [
     ],
 
     live: "https://crm-software-frontend-one.vercel.app/dashboard",
-
+    github: "",
     // github:
     //  frontend:
     //   "https://git.upcode.in/upcode/crm-live-project-batch-9-frontend-c.git",
