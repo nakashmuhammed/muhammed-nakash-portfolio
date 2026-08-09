@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { FiDownload } from "react-icons/fi";
 import { FiArrowRight } from "react-icons/fi";
 import Image from "next/image";
-
 export default function Hero() {
   return (
     <section id="home"
@@ -19,7 +18,7 @@ export default function Hero() {
         >
           <div className="max-w-2xl">
             <p className="mb-4 text-blue-400 font-medium">
-              👋 Welcome to my portfolio
+              Welcome to my portfolio
             </p>
 
             <h1 className="text-5xl font-extrabold leading-tight md:text-7xl">
@@ -35,23 +34,15 @@ export default function Hero() {
               React • Next.js • Node.js • Express.js • MongoDB • TypeScript
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
-              <button className="rounded-xl bg-blue-600 px-6 py-3 font-semibold transition-all duration-300 hover:scale-105 hover:bg-blue-700">
-                View Projects
-                <FiArrowRight />
-              </button>
+          <div className="mt-10 flex flex-row gap-3">
+  <button className="rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold md:px-6 md:text-base">
+    View Projects
+  </button>
 
-              <button className="rounded-xl border border-gray-600 px-6 py-3 transition-all duration-300 hover:scale-105 hover:border-blue-500">
-                <a
-                  href="/Muhammed_Nakash_Resume.pdf"
-                  download
-                  className="inline-flex items-center justify-center gap-2"
-                >
-                  <span>Download Resume</span>
-                  <FiDownload className="h-5 w-5" />
-                </a>
-              </button>
-            </div>
+  <button className="rounded-xl border border-gray-600 px-4 py-3 text-sm md:px-6 md:text-base">
+    Download Resume
+  </button>
+</div>
           </div>
         </motion.div>
 
