@@ -2,6 +2,8 @@ export const projects = [
   {
     title: "CRM Software",
     type: "Team Project",
+    image: "projects/crm.png",
+
     description:
       "A full-stack CRM application built using the MERN stack to manage customers, deals and sales workflows.",
 
@@ -19,32 +21,74 @@ export const projects = [
 
     live: "https://crm-software-frontend-one.vercel.app/dashboard",
     github: "",
-    // github:
-    //  frontend:
-    //   "https://git.upcode.in/upcode/crm-live-project-batch-9-frontend-c.git",
-    //  backend:  
-    //   "https://git.upcode.in/upcode/crm-live-project-batch-9-backend-c.git",
   },
 
-  {
-    title: "Next.js E-Commerce",
-    type: "Personal Project",
+ {
+  title: "Full Stack E-Commerce",
+  type: "Personal Project",
+  image:"projects/ecommerce.png",
+  description:
+    "A full-stack e-commerce platform with authentication, cart management, and order processing.",
 
-    description:
-      "Modern e-commerce frontend built using Next.js, TypeScript and Tailwind CSS.",
+  contribution:
+    "Built the complete MERN application including frontend, backend APIs, authentication, and MongoDB integration.",
 
-    contribution:
-      "Designed responsive UI, product listing, product details, shopping cart and reusable React components.",
+  tech: [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT",
+    "Tailwind CSS",
+  ],
+   github: "https://github.com/nakashmuhammed/solar-storm-prediction--analysis",
 
-    tech: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Redux Toolkit",
-    ],
+  
+},
+{
+  title: "Next.js Frontend Project",
+  type: "Personal Project",
+  image:"projects/nextjsfrontend.png",
+  
 
-    live: "https://ecart-nextjs.vercel.app/",
+  description:
+    "A modern e-commerce frontend built with Next.js featuring product browsing, filtering, search, and responsive design.",
 
-    github: "",
-  },
+  contribution:
+    "Developed the complete frontend application using Next.js, React, TypeScript, and Tailwind CSS.",
+
+  tech: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Redux Toolkit",
+  ],
+
+  live: "https://ecart-nextjs.vercel.app/",
+},
+{
+  title: "Solar Storm Prediction Analysis",
+  type: "Academic Project",
+
+  image: "/projects/solar.png",
+
+  description:
+    "A machine learning-based project that analyzes solar activity data to predict potential solar storms using historical space weather datasets.",
+
+  contribution:
+    "Performed data preprocessing, feature engineering, model training, and data visualization using Python and machine learning techniques.",
+
+  tech: [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Matplotlib",
+  ],
+  github: "https://github.com/nakashmuhammed/solar-storm-prediction--analysis",
+}
+
+
 ];

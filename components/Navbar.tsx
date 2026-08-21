@@ -8,7 +8,7 @@ export default function Navbar() {
 
   const navLinks = [
     "Home",
-    "About",
+    // "About",
     "Skills",
     "Projects",
     "Experience",

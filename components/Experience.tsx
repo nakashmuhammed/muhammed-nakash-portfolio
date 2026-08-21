@@ -14,25 +14,23 @@ const timeline = [
     subtitle: "Bangalore North University",
     period: "2022 – 2025",
     description:
-      "Completed Bachelor of Computer Applications with a strong foundation in programming, databases, and software development.",
+      "Strong foundation in programming, databases, and software development.",
   },
-
-   {
+  {
     icon: <FaBriefcase />,
-    title: "AI & ML Internship",
+    title: "AI & ML Intern",
     subtitle: "Cranes Varsity, Bangalore",
-    period: "2024 • 1 Month",
+    period: "2024",
     description:
-      "Completed a one-month internship in Artificial Intelligence and Machine Learning, gaining practical exposure to Python, data analysis, and machine learning fundamentals.",
+      "Worked with Python, data analysis, and machine learning fundamentals.",
   },
-
   {
     icon: <FaLaptopCode />,
-    title: "MERN Stack Internship Training",
+    title: "MERN Stack Developer Intern",
     subtitle: "Upcode Software Labs",
-    period: "2025 – Present",
+    period: "2025 – 2026",
     description:
-      "Currently undergoing internship training in the MERN stack, building real-world full-stack applications using React, Next.js, Node.js, Express.js, MongoDB, TypeScript, Tailwind CSS, and REST APIs.",
+      "Built full-stack web applications using the MERN stack and REST APIs.",
   },
 ];
 
@@ -52,7 +50,7 @@ export default function Experience() {
         </h2>
 
         <p className="mt-4 text-gray-400">
-          My journey towards becoming a Full Stack MERN Developer.
+          My journey towards becoming a Full Stack Developer.
         </p>
       </motion.div>
 
@@ -61,7 +59,7 @@ export default function Experience() {
           <motion.div
             key={item.title}
             whileHover={{ scale: 1.02 }}
-            className="rounded-2xl border border-gray-800 bg-gray-900/60 p-8 transition hover:border-blue-500"
+            className="rounded-2xl border border-gray-800 bg-gray-900/60 p-8"
           >
             <div className="flex items-start gap-5">
               <div className="rounded-full bg-blue-500/10 p-4 text-2xl text-blue-500">
