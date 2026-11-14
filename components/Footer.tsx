@@ -1,79 +1,83 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { FiGithub, FiLinkedin, FiArrowUp } from "react-icons/fi";
+import { FiArrowUp, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { SiWhatsapp } from "react-icons/si";
+import { profile } from "@/data/portfolio";
 
 export default function Footer() {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
-    <footer className="border-t border-gray-800 bg-black">
-      <div className="mx-auto max-w-7xl px-6 py-10">
+    <footer className="border-t border-slate-800/80 bg-[#060a14] py-12 px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto max-w-7xl flex flex-col md:flex-row items-center justify-between gap-6">
+        {/* Brand & info */}
+        <div className="flex flex-col items-center md:items-start text-center md:text-left">
+          <div className="flex items-center gap-2">
+            <span className="font-mono text-base font-bold text-emerald-400">
+              MN.
+            </span>
+            <span className="text-sm font-semibold text-white">
+              {profile.name}
+            </span>
+          </div>
+          <p className="mt-1 text-xs text-slate-400">
+            Software Developer · Dubai, United Arab Emirates
+          </p>
+          <p className="mt-1 text-[11px] text-slate-500 font-mono">
+            © {new Date().getFullYear()} Muhammed Nakash Latheef. Built with Next.js, TypeScript &amp; Tailwind.
+          </p>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center gap-6"
-        >
-          {/* Logo */}
-          <h2 className="text-3xl font-bold tracking-wide">
-            <span className="text-blue-500">M</span>N
-          </h2>
-
-          {/* Name */}
-          <div className="text-center">
-            <h3 className="text-xl font-semibold">
-              Muhammed Nakash
-            </h3>
-
-            <p className="mt-2 text-gray-400">
-            Full Stack Developer | MERN Stack Developer
-            </p>
+        {/* Social Icons & Back to top */}
+        <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2">
+            <a
+              href={profile.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900/80 text-slate-400 hover:text-white hover:border-slate-700 transition"
+            >
+              <FiGithub className="text-sm" />
+            </a>
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900/80 text-slate-400 hover:text-white hover:border-slate-700 transition"
+            >
+              <FiLinkedin className="text-sm" />
+            </a>
+            <a
+              href={profile.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900/80 text-slate-400 hover:text-emerald-400 hover:border-slate-700 transition"
+            >
+              <SiWhatsapp className="text-sm" />
+            </a>
+            <a
+              href={`mailto:${profile.email}`}
+              aria-label="Email"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900/80 text-slate-400 hover:text-white hover:border-slate-700 transition"
+            >
+              <FiMail className="text-sm" />
+            </a>
           </div>
 
-          {/* Social Links */}
-          <div className="flex gap-5">
-            <a
-              href="https://github.com/nakashmuhammed"
-              target="_blank"
-              className="rounded-full border border-gray-700 p-3 transition-all duration-300 hover:border-blue-500 hover:text-blue-500"
-            >
-              <FiGithub size={20} />
-            </a>
-
-            <a
-              href="http://linkedin.com/in/muhammed-nakash-latheef-b61033355"
-              target="_blank"
-              className="rounded-full border border-gray-700 p-3 transition-all duration-300 hover:border-blue-500 hover:text-blue-500"
-            >
-              <FiLinkedin size={20} />
-            </a>
-          </div>
-
-          {/* Copyright */}
-          <p className="text-center text-sm text-gray-500">
-            © {new Date().getFullYear()} Muhammed Nakash. All Rights Reserved.
-          </p>
-
-          {/* Built With */}
-          <p className="text-center text-sm text-gray-600">
-            Built with ❤️ using Next.js, TypeScript & Tailwind CSS
-          </p>
-
-          {/* Scroll To Top */}
           <button
-            onClick={() =>
-              window.scrollTo({
-                top: 0,
-                behavior: "smooth",
-              })
-            }
-            className="mt-4 rounded-full bg-blue-600 p-3 transition-all duration-300 hover:scale-110 hover:bg-blue-700"
-            aria-label="Scroll to top"
+            type="button"
+            onClick={scrollToTop}
+            aria-label="Back to top"
+            className="flex items-center gap-1.5 rounded-lg border border-slate-800 bg-slate-900/80 px-3 py-2 text-xs font-mono text-slate-300 hover:text-white hover:border-slate-700 transition"
           >
-            <FiArrowUp />
+            Top <FiArrowUp className="text-xs text-emerald-400" />
           </button>
-        </motion.div>
-
+        </div>
       </div>
     </footer>
   );

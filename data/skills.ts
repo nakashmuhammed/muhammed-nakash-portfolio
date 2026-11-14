@@ -6,14 +6,6 @@ import {
   SiTailwindcss,
   SiHtml5,
   SiCss,
-  SiNodedotjs,
-  SiExpress,
-  SiMongodb,
-  SiPostgresql,
-  SiGit,
-  SiGithub,
-  SiPostman,
-  SiVercel,
 } from "react-icons/si";
 
 export const frontendSkills = [
